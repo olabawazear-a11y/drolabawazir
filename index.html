@@ -48,7 +48,7 @@ html[data-lang=en] .brand{font-family:"Cormorant Garamond",serif;font-size:21px}
   <a class="brand" href="#top"><span lang="ar">د. علا باوزير</span><span lang="en">Dr. Ola (Ala) Bawazir</span></a>
   <nav class="nav">
     <a href="#books"><span lang="ar">كتبي</span><span lang="en">My books</span></a>
-    <a href="#pay"><span lang="ar">طرق الدفع</span><span lang="en">Payment</span></a>
+    <a href="pay.html"><span lang="ar">طرق الدفع</span><span lang="en">Payment</span></a>
     <a href="#courses"><span lang="ar">الدورات</span><span lang="en">Courses</span></a>
     <a href="#contact"><span lang="ar">تواصل</span><span lang="en">Contact</span></a>
   </nav>
@@ -119,56 +119,6 @@ details.ds{margin:0 0 14px}
 </div></section>
 
 <style>
-.pay{padding:56px 0}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.tab{min-height:46px;padding:0 20px;border-radius:99px;border:1.5px solid var(--gold);background:transparent;color:var(--gold);font:700 15.5px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
-.tab[aria-selected=true]{background:var(--gold);color:#fff}
-.pane{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:22px;align-items:start}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
-.panel h3{margin:0 0 12px;font-size:19px}
-.pr{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
-.pr:first-of-type{border-top:0}
-.pr b{color:var(--gold);white-space:nowrap}
-.qr{text-align:center}
-.qr img{width:min(100%,230px);height:auto;border-radius:12px}
-.qr p{color:var(--soft);font-size:14px;margin:4px 0 12px}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
-.row:first-child{border-top:0}
-.row span{display:block;color:var(--soft);font-size:13.5px}
-.row b{font-size:16px;unicode-bidi:plaintext;overflow-wrap:anywhere}
-.cp{flex:none;min-height:44px;min-width:62px;border-radius:12px;border:1.5px solid var(--gold);background:transparent;color:var(--gold);font:700 14px "IBM Plex Sans Arabic",sans-serif;cursor:pointer}
-.cp.ok{background:var(--gold);color:#fff}
-.sep{font-weight:700;margin:14px 0 4px}
-.steps{margin-top:22px;background:var(--deep);color:#f8f2e7;border-radius:20px;padding:22px}
-.steps ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:10px 0 0;padding:0;list-style:none;counter-reset:s}
-.steps li{counter-increment:s}
-.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#B0741E;color:#fff;font-weight:800;margin-inline-end:8px}
-.steps b,.steps a{color:#f3c26b}
-@media(max-width:820px){.pane{grid-template-columns:minmax(0,1fr)}.steps ol{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="pay" id="pay"><div class="w">
-  <h2><span lang="ar">طرق الدفع</span><span lang="en">Payment methods</span></h2>
-  <p class="kick"><span lang="ar">لشراء نسخة PDF مباشرة. اختر بلدك:</span><span lang="en">To buy a PDF copy directly. Choose where you are:</span></p>
-  <div class="tabs" role="tablist">
-    <button class="tab" role="tab" data-r="my" aria-selected="true"><span lang="ar">داخل ماليزيا</span><span lang="en">Malaysia</span></button>
-    <button class="tab" role="tab" data-r="ab" aria-selected="false"><span lang="ar">من الخارج</span><span lang="en">Abroad</span></button>
-    <button class="tab" role="tab" data-r="ye" aria-selected="false"><span lang="ar">اليمن</span><span lang="en">Yemen</span></button>
-  </div>
-  <div class="pane">
-    <div class="panel"><h3><span lang="ar">الأسعار</span><span lang="en">Prices</span></h3><div id="prices"></div></div>
-    <div class="panel" id="how"></div>
-  </div>
-  <div class="steps">
-    <div><span lang="ar">اكتب في ملاحظة التحويل: <b>اسمك واسم الكتاب</b>. ويمكنك شراء أكثر من كتاب بتحويل واحد.</span><span lang="en">Add <b>your name and the book title</b> as the transfer reference. You can buy several books in one transfer.</span></div>
-    <ol>
-      <li><span lang="ar">حوّل المبلغ بالطريقة التي تناسبك.</span><span lang="en">Pay with the method that suits you.</span></li>
-      <li><span lang="ar">أرسل صورة الإيصال إلى</span><span lang="en">Send the receipt to</span> <b dir="ltr">Olabawazear@gmail.com</b> <span lang="ar">أو تيليجرام</span><span lang="en">or Telegram</span> <a href="https://t.me/OlaBawazir" target="_blank" rel="noopener" dir="ltr">@OlaBawazir</a></li>
-      <li><span lang="ar">تصلك نسخة الكتاب PDF</span><span lang="en">You’ll receive your PDF copy</span></li>
-    </ol>
-  </div>
-</div></section>
-
-<style>
 .courses{background:var(--deep);color:#f8f2e7;padding:50px 0}
 .courses .w{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .courses h2{color:#f3c26b}
@@ -220,7 +170,7 @@ const B=[
   den:['An attempt to revive the art of thinking: how the mind works, and how our decisions and frame of reference are formed.','<b>Part One, Thinking</b>: decision-making, logic and fallacies, patterns of thought and their distortions. <b>Part Two, Thought</b>: the Greek and Western mind, the stages of the Muslim mind, and practical ways out of harmful thinking habits.','Each chapter closes with a summary of its key ideas.']}
 ];
 const T=(a,e)=>`<span lang="ar">${a}</span><span lang="en">${e}</span>`;
-document.getElementById('grid').innerHTML=B.map(b=>`<article class="bk">
+const G=document.getElementById('grid'); if(G) G.innerHTML=B.map(b=>`<article class="bk">
  <img class="cv" src="${b.cv}" alt="${b.ar}" loading="lazy">
  <h3>${T(b.ar,b.en)}</h3><p class="sub">${T(b.sar,b.sen)}</p>
  <div class="meta"><span class="pill">${T(b.pg[0],b.pg[1])}</span><span class="pill">${T(b.lg[0],b.lg[1])}</span><span class="pill p" dir="ltr">${T(b.price.ab[0],b.price.ab[1])}</span></div>
@@ -228,7 +178,7 @@ document.getElementById('grid').innerHTML=B.map(b=>`<article class="bk">
  <details class="ds"><summary>${T('اقرأ وصف الكتاب ↓','Read the description ↓')}</summary>${b.dar.map((p,i)=>`<p>${T(p,b.den[i])}</p>`).join('')}</details>
  <div class="acts">
   ${b.amz?`<a class="btn m" href="${b.amz}" target="_blank" rel="noopener">${T('أمازون كيندل','Amazon Kindle')}</a>`:`<span class="btn off">${T('أمازون · قريباً','Amazon · soon')}</span>`}
-  <a class="btn" href="#pay">${T('نسخة PDF','PDF copy')}</a>
+  <a class="btn" href="pay.html">${T('نسخة PDF','PDF copy')}</a>
   <a class="btn full" href="${b.smp}" target="_blank" rel="noopener">${T('اطّلع على الكتاب','Preview the book')}</a>
  </div></article>`).join('');
 
@@ -241,8 +191,8 @@ const H={
    <p class="sep">${T('أو PayPal','Or PayPal')}</p>${R('البريد','Email','Olabawazear@gmail.com')}`,
  ye:`<h3>${T('عن طريق العمقي','Via Al-Amqi transfer')}</h3>${R('الاسم','Name','خالد عبدالله باوزير',1,'Khaled Abdullah Bawazir (خالد عبدالله باوزير)')}${R('رقم البطاقة','ID card number','بط-08010009991',1,'08010009991')}${R('رقم الحساب','Account number','254030144')}`
 };
-const tabs=[...document.querySelectorAll('.tab')];
-function show(r){
+const tabs=[...document.querySelectorAll('.tab')]; const PR=document.getElementById('prices');
+function show(r){ if(!PR) return;
   tabs.forEach(t=>t.setAttribute('aria-selected',t.dataset.r===r));
   document.getElementById('prices').innerHTML=B.map(b=>`<div class="pr"><span>${T(b.ar,b.en)}</span><b dir="ltr">${T(b.price[r][0],b.price[r][1])}</b></div>`).join('');
   document.getElementById('how').innerHTML=H[r];
@@ -262,7 +212,7 @@ const S=[['m','راسلني على تيليجرام','Message me on Telegram','@
  ['','تيك توك','TikTok','@drolabawazir','https://www.tiktok.com/@drolabawazir'],
  ['','يوتيوب','YouTube','@drolabawazir','https://www.youtube.com/@drolabawazir'],
  ['','فيسبوك','Facebook','dr.olabawazir','https://www.facebook.com/dr.olabawazir']];
-document.getElementById('soc').innerHTML=S.map(([c,a,e,h,u])=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${T(a,e)}<small dir="ltr">${h}</small></a>`).join('');
+const SO=document.getElementById('soc'); if(SO) SO.innerHTML=S.map(([c,a,e,h,u])=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${T(a,e)}<small dir="ltr">${h}</small></a>`).join('');
 
 const root=document.documentElement;
 function setLang(l){
