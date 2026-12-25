@@ -84,7 +84,7 @@ html[dir=ltr] .ph::after{inset:auto auto -14px -14px;border-radius:0 0 0 120px}
     <p class="why"><span lang="ar">هنا تجد كتباً ودورات تساعدك على فهم نفسك، وترتيب أفكارك، والانتقال من الحيرة إلى الوضوح… خطوة بخطوة</span><span lang="en">Here you’ll find books and courses that help you understand yourself, organize your thoughts, and move from confusion to clarity… step by step</span></p>
     <div class="cta">
       <a class="btn m" href="#books"><span lang="ar">كتبي</span><span lang="en">My books</span></a>
-      <a class="btn" href="#books"><span lang="ar">العيّنات المجانية</span><span lang="en">Free samples</span></a>
+      <a class="btn" href="#books"><span lang="ar">اطّلع على كتبي</span><span lang="en">Preview my books</span></a>
       <a class="btn" href="#contact"><span lang="ar">تواصل معي</span><span lang="en">Contact me</span></a>
     </div>
   </div>
@@ -114,7 +114,7 @@ details.ds{margin:0 0 14px}
 </style>
 <section class="books" id="books"><div class="w">
   <h2><span lang="ar">كتبي</span><span lang="en">My books</span></h2>
-  <p class="kick"><span lang="ar">اقرأ عيّنة مجانية من كل كتاب، ثم اختر النسخة التي تناسبك: كيندل أو PDF.</span><span lang="en">Read a free sample of each book, then choose Kindle or a PDF copy.</span></p>
+  <p class="kick"><span lang="ar">اطّلع على جزء من كل كتاب، ثم اختر النسخة التي تناسبك: كيندل أو PDF.</span><span lang="en">Preview each book, then choose Kindle or a PDF copy.</span></p>
   <div class="grid" id="grid"></div>
 </div></section>
 
@@ -229,7 +229,7 @@ document.getElementById('grid').innerHTML=B.map(b=>`<article class="bk">
  <div class="acts">
   ${b.amz?`<a class="btn m" href="${b.amz}" target="_blank" rel="noopener">${T('أمازون كيندل','Amazon Kindle')}</a>`:`<span class="btn off">${T('أمازون · قريباً','Amazon · soon')}</span>`}
   <a class="btn" href="#pay">${T('نسخة PDF','PDF copy')}</a>
-  <a class="btn full" href="${b.smp}" target="_blank" rel="noopener">${T('حمّل عيّنة مجانية','Download a free sample')}</a>
+  <a class="btn full" href="${b.smp}" target="_blank" rel="noopener">${T('اطّلع على الكتاب','Preview the book')}</a>
  </div></article>`).join('');
 
 const R=(ar,en,v,cp=1,ve)=>`<div class="row"><div><span>${T(ar,en)}</span><b dir="ltr">${ve?T(v,ve):v}</b></div>${cp?`<button class="cp" data-v="${v}">${T('نسخ','Copy')}</button>`:''}</div>`;
