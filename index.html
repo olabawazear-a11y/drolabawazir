@@ -50,6 +50,7 @@ html[data-lang=en] .brand{font-family:"Cormorant Garamond",serif;font-size:21px}
     <a href="#books"><span lang="ar">كتب</span><span lang="en">Books</span></a>
     <a href="pay.html"><span lang="ar">طرق الدفع</span><span lang="en">Payment</span></a>
     <a href="#courses"><span lang="ar">الدورات</span><span lang="en">Courses</span></a>
+    <a href="#articles"><span lang="ar">مقالات</span><span lang="en">Articles</span></a>
     <a href="#contact"><span lang="ar">تواصل</span><span lang="en">Contact</span></a>
   </nav>
   <div class="lang" role="group" aria-label="Language">
@@ -134,6 +135,23 @@ details.ds{margin:0 0 14px}
 </div></section>
 
 <style>
+.arts{padding:56px 0 10px}
+.prof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.prof a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:62px;padding:0 18px;border:1px solid var(--line);background:var(--card);border-radius:16px;text-decoration:none;font-weight:700}
+.prof a small{color:var(--soft);font-weight:500;font-size:13px}
+@media(max-width:760px){.prof{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="arts" id="articles"><div class="w">
+  <h2><span lang="ar">مقالات</span><span lang="en">Articles</span></h2>
+  <p class="kick"><span lang="ar">أبحاثي ومقالاتي المنشورة.</span><span lang="en">My published research and articles.</span></p>
+  <div id="artlist"></div>
+  <div class="prof">
+    <a href="https://scholar.google.com/citations?user=SFxjnSAAAAAJ&amp;hl=en" target="_blank" rel="noopener"><span><span lang="ar">جوجل سكولار</span><span lang="en">Google Scholar</span></span><small dir="ltr">Google Scholar</small></a>
+    <a href="https://orcid.org/0000-0003-3951-4984" target="_blank" rel="noopener"><span><span lang="ar">أوركيد</span><span lang="en">ORCID</span></span><small dir="ltr">0000-0003-3951-4984</small></a>
+  </div>
+</div></section>
+
+<style>
 .contact{padding:56px 0 30px}
 .soc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .soc a{display:flex;align-items:center;justify-content:space-between;min-height:58px;padding:0 18px;border:1px solid var(--line);background:var(--card);border-radius:16px;text-decoration:none;font-weight:700}
@@ -212,8 +230,7 @@ const S=[['m','راسلني على تيليجرام','Message me on Telegram','@
  ['','تيك توك','TikTok','@drolabawazir','https://www.tiktok.com/@drolabawazir'],
  ['','يوتيوب','YouTube','@drolabawazir','https://www.youtube.com/@drolabawazir'],
  ['','فيسبوك','Facebook','dr.olabawazir','https://www.facebook.com/dr.olabawazir'],
- ['','لينكدإن','LinkedIn','Dr. Ala Bawazir','https://www.linkedin.com/in/dr-ala-bawazir-%D8%AF-%D8%B9%D9%84%D8%A7-%D8%A8%D8%A7%D9%88%D8%B2%D9%8A%D8%B1-9348b637'],
- ['','جوجل سكولار','Google Scholar','أبحاثي · My research','https://scholar.google.com/citations?user=SFxjnSAAAAAJ&hl=en']];
+ ['','لينكدإن','LinkedIn','Dr. Ala Bawazir','https://www.linkedin.com/in/dr-ala-bawazir-%D8%AF-%D8%B9%D9%84%D8%A7-%D8%A8%D8%A7%D9%88%D8%B2%D9%8A%D8%B1-9348b637']];
 const SO=document.getElementById('soc'); if(SO) SO.innerHTML=S.map(([c,a,e,h,u])=>`<a class="${c}" href="${u}" target="_blank" rel="noopener">${T(a,e)}<small dir="ltr">${h}</small></a>`).join('');
 
 const root=document.documentElement;
