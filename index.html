@@ -140,6 +140,7 @@ details.ds{margin:0 0 14px}
 .ar{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
 .ar .y{display:inline-block;align-self:flex-start;background:var(--gold);color:#fff;border-radius:99px;padding:0 10px;font-size:13px;font-weight:700;margin-bottom:8px}
 .ar h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;line-height:1.3;margin:0 0 6px;text-align:left}
+.ar h3.h-ar{font-family:"El Messiri",serif;text-align:start;font-size:18px}
 .ar .tr{margin:0 0 8px;font-weight:600;font-size:15px}
 .ar .j{color:var(--soft);font-size:13.5px;margin:0 0 14px;text-align:left}
 .ar .btn{margin-top:auto;min-height:44px;font-size:15px;align-self:flex-start}
@@ -215,10 +216,11 @@ const A=[
  [2024,'The impact of third-person effect on social networking sites privacy risks and protective measures adoption among Yemeni students in Malaysia','أثر الشخص الثالث في مخاطر الخصوصية على مواقع التواصل وتبنّي إجراءات الحماية لدى الطلبة اليمنيين في ماليزيا','Heliyon · Vol. 10, No. 9 · with S. A. Idid','https://www.cell.com/heliyon/fulltext/S2405-8440(24)06417-X'],
  [2024,'The Third-Person Effect and Islamic Religiosity: Perceptions of Moral and Non-Moral Issues on Social Networking Sites among IIUM Students','تأثير الشخص الثالث والتديّن الإسلامي: تصوّرات طلبة الجامعة الإسلامية العالمية للقضايا الأخلاقية وغير الأخلاقية على مواقع التواصل','Millah: Journal of Religious Studies · Vol. 23, No. 2 · with S. Abdul Same’e, H. M. Mansoor','https://journal.uii.ac.id/Millah/article/view/34271'],
  [2024,'The First-Person Effect on Environmental Issues and Religiosity','أثر الشخص الأول في القضايا البيئية وعلاقته بالتديّن','Revista de Gestão Social e Ambiental · Vol. 18, No. 3 · with H. M. Mansoor, S. Abdul Same’e','https://rgsa.openaccesspublications.org/rgsa/article/view/7112'],
- [2023,'COVID-19 Concern and Movement Controlled Order in Malaysia Among Yemeni Students: Third Person Effect Analysis','القلق من كوفيد-19 وأمر تقييد الحركة في ماليزيا لدى الطلبة اليمنيين: تحليل وفق نظرية تأثير الشخص الثالث','Journal of Communication Education · Vol. 3, No. 1','https://www.macemalaysia.org/volume3-issue-1']
+ [2023,'COVID-19 Concern and Movement Controlled Order in Malaysia Among Yemeni Students: Third Person Effect Analysis','القلق من كوفيد-19 وأمر تقييد الحركة في ماليزيا لدى الطلبة اليمنيين: تحليل وفق نظرية تأثير الشخص الثالث','Journal of Communication Education · Vol. 3, No. 1','https://www.macemalaysia.org/volume3-issue-1'],
+ [2019,'Facebook Use and its Effect on Adolescents’ Academic Achievement: A Descriptive Study of Primary and Secondary School Students in Aden','استخدام الفيسبوك وتأثيره على التحصيل الدراسي للمراهقين: دراسة وصفية ميدانية على عينة من طلبة المدارس الأساسية والثانوية في مدينة عدن','Al-Risalah: Journal of Islamic Revealed Knowledge and Human Sciences (IIUM) · with A. M. Al-Qudah','https://journals.iium.edu.my/al-risalah/index.php/al-risalah/article/view/144','ar']
 ];
 const AL=document.getElementById('artlist');
-if(AL){AL.className='alist';AL.innerHTML=A.map(([y,t,ta,j,u])=>`<article class="ar"><span class="y">${y}</span><h3 lang="en" dir="ltr" style="display:block!important">${t}</h3><p class="tr"><span lang="ar">${ta}</span></p><p class="j" dir="ltr">${j}</p><a class="btn" href="${u}" target="_blank" rel="noopener">${T('اقرأ المقال','Read the article')}</a></article>`).join('');}
+if(AL){AL.className='alist';AL.innerHTML=A.map(([y,t,ta,j,u,l])=>`<article class="ar"><span class="y">${y}</span>${l==='ar'?`<h3 class="h-ar">${ta}</h3><p class="tr" dir="ltr"><span lang="en">${t}</span></p>`:`<h3 lang="en" dir="ltr" style="display:block!important">${t}</h3><p class="tr"><span lang="ar">${ta}</span></p>`}<p class="j" dir="ltr">${j}</p><a class="btn" href="${u}" target="_blank" rel="noopener">${T('اقرأ المقال','Read the article')}</a></article>`).join('');}
 const R=(ar,en,v,cp=1,ve)=>`<div class="row"><div><span>${T(ar,en)}</span><b dir="ltr">${ve?T(v,ve):v}</b></div>${cp?`<button class="cp" data-v="${v}">${T('نسخ','Copy')}</button>`:''}</div>`;
 const NAME='ALA OMAR MOHAMMED BA WAZIR', ACC='564490472722';
 const H={
